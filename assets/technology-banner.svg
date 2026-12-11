@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="INTECH Technology Dashboard Banner">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fadeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#087CFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#164BFF" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B8C4D6" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="180" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="180" rx="14" fill="url(#gridPattern)"/>
+  <rect x="1" y="1" width="1198" height="178" rx="13" fill="none" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.2"/>
+  <path d="M 880 20 L 1160 20 L 1180 40 L 1180 160 L 900 160 L 880 140 Z" fill="#087CFF" fill-opacity="0.08" stroke="#087CFF" stroke-opacity="0.35"/>
+  <text x="56" y="64" fill="#00E5FF" font-family="'Courier New', monospace" font-size="13" letter-spacing="3.5">02 // SYSTEM ARCHITECTURE &amp; STACK</text>
+  <text x="56" y="112" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3">TECHNOLOGY DASHBOARD</text>
+  <text x="56" y="144" fill="#B8C4D6" font-family="'Segoe UI', Arial, sans-serif" font-size="15">Full-Stack Web • Mobile • Desktop • Cloud • Security • AI Engineering</text>
+  <g transform="translate(920, 52)">
+    <rect width="220" height="76" rx="8" fill="#050810" stroke="#00E5FF" stroke-opacity="0.5"/>
+    <text x="16" y="28" fill="#00E5FF" font-family="'Courier New', monospace" font-size="12">MODULES // ACTIVE</text>
+    <rect x="16" y="42" width="42" height="16" rx="3" fill="#087CFF" fill-opacity="0.4" stroke="#087CFF"/>
+    <rect x="66" y="42" width="42" height="16" rx="3" fill="#00E5FF" fill-opacity="0.3" stroke="#00E5FF"/>
+    <rect x="116" y="42" width="42" height="16" rx="3" fill="#8B5CF6" fill-opacity="0.35" stroke="#8B5CF6"/>
+    <rect x="166" y="42" width="38" height="16" rx="3" fill="#164BFF" fill-opacity="0.4" stroke="#164BFF"/>
+  </g>
+</svg>

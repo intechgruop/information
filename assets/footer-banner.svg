@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="INTECH GROUP Footer Banner">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fadeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#087CFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#164BFF" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B8C4D6" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="160" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="158" rx="13" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.5" stroke-width="1.2"/>
+  <line x1="120" y1="34" x2="1080" y2="34" stroke="url(#fadeLine)" stroke-width="1"/>
+  <text x="600" y="76" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="8">INTECH GROUP</text>
+  <text x="600" y="106" text-anchor="middle" fill="#00E5FF" font-family="'Courier New', monospace" font-size="14" letter-spacing="4">INNOVATION • TECHNOLOGY • CREATIVITY</text>
+  <text x="600" y="134" text-anchor="middle" fill="#B8C4D6" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="1.5">FUTURE TECHNOLOGY × MODERN ART × DIGITAL INNOVATION</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="INTECH Digital Network Architecture Illustration">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fadeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#087CFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#164BFF" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B8C4D6" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="#050810"/>
+  <rect width="1200" height="260" rx="16" fill="url(#dotPattern)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#087CFF" stroke-opacity="0.45"/>
+  <!-- Mesh Connections -->
+  <g stroke="#087CFF" stroke-opacity="0.45" stroke-width="1.5">
+    <line x1="160" y1="150" x2="360" y2="90"/>
+    <line x1="160" y1="150" x2="360" y2="205"/>
+    <line x1="360" y1="90" x2="600" y2="140"/>
+    <line x1="360" y1="205" x2="600" y2="140"/>
+    <line x1="600" y1="140" x2="840" y2="85"/>
+    <line x1="600" y1="140" x2="840" y2="205"/>
+    <line x1="840" y1="85" x2="1040" y2="145"/>
+    <line x1="840" y1="205" x2="1040" y2="145"/>
+  </g>
+  <!-- Nodes -->
+  <circle cx="160" cy="150" r="10" fill="#071426" stroke="#00E5FF" stroke-width="2"/>
+  <circle cx="360" cy="90" r="10" fill="#071426" stroke="#087CFF" stroke-width="2"/>
+  <circle cx="360" cy="205" r="10" fill="#071426" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="600" cy="140" r="16" fill="#071426" stroke="#00E5FF" stroke-width="2.5"/>
+  <circle cx="600" cy="140" r="5" fill="#00E5FF"/>
+  <circle cx="840" cy="85" r="10" fill="#071426" stroke="#087CFF" stroke-width="2"/>
+  <circle cx="840" cy="205" r="10" fill="#071426" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="1040" cy="145" r="10" fill="#071426" stroke="#00E5FF" stroke-width="2"/>
+  <!-- Labels -->
+  <text x="160" y="182" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">CLIENT</text>
+  <text x="360" y="70" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">WEB / UI</text>
+  <text x="360" y="232" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">MOBILE / PC</text>
+  <text x="600" y="108" text-anchor="middle" fill="#00E5FF" font-family="'Courier New', monospace" font-size="12" font-weight="700">INTECH CORE</text>
+  <text x="840" y="65" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">AI / NLP</text>
+  <text x="840" y="232" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">SECURITY</text>
+  <text x="1040" y="178" text-anchor="middle" fill="#B8C4D6" font-family="'Courier New', monospace" font-size="11">CLOUD / DB</text>
+  <text x="40" y="42" fill="#00E5FF" font-family="'Courier New', monospace" font-size="12" letter-spacing="3">TOPOLOGY // EXPERIMENTAL ECOSYSTEM MESH</text>
+</svg>

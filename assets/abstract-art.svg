@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-label="INTECH Experimental Abstract Digital Art">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fadeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#087CFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#164BFF" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B8C4D6" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="320" rx="16" fill="#050810"/>
+  <rect x="1" y="1" width="798" height="318" rx="15" fill="none" stroke="#164BFF" stroke-opacity="0.5"/>
+  <path d="M 0 240 C 180 100, 320 300, 520 150 C 640 60, 720 160, 800 110 L 800 320 L 0 320 Z" fill="#087CFF" fill-opacity="0.18"/>
+  <path d="M 0 270 C 200 160, 380 290, 580 180 C 690 120, 750 200, 800 170 L 800 320 L 0 320 Z" fill="#8B5CF6" fill-opacity="0.22"/>
+  <path d="M 40 220 Q 220 40 420 190 T 760 90" fill="none" stroke="#00E5FF" stroke-width="2.5"/>
+  <path d="M 40 250 Q 260 90 460 220 T 760 130" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="420" cy="190" r="28" fill="none" stroke="#00E5FF" stroke-width="1.5"/>
+  <circle cx="420" cy="190" r="8" fill="#00E5FF"/>
+  <text x="36" y="46" fill="#00E5FF" font-family="'Courier New', monospace" font-size="12" letter-spacing="3">ART_SPEC // 01 — FLUID WAVEFORM</text>
+  <text x="36" y="70" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">EXPERIMENTAL DIGITAL ART</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="INTECH AI and Machine Learning Banner">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fadeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#087CFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#164BFF" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B8C4D6" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="180" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="178" rx="13" fill="none" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1.2"/>
+  <!-- Neural Graph Right -->
+  <g stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2">
+    <line x1="880" y1="45" x2="980" y2="90"/>
+    <line x1="880" y1="135" x2="980" y2="90"/>
+    <line x1="880" y1="45" x2="980" y2="40"/>
+    <line x1="880" y1="135" x2="980" y2="140"/>
+    <line x1="980" y1="40" x2="1080" y2="90"/>
+    <line x1="980" y1="90" x2="1080" y2="90"/>
+    <line x1="980" y1="140" x2="1080" y2="90"/>
+    <line x1="1080" y1="90" x2="1150" y2="60"/>
+    <line x1="1080" y1="90" x2="1150" y2="120"/>
+  </g>
+  <g>
+    <circle cx="880" cy="45" r="5" fill="#00E5FF"/>
+    <circle cx="880" cy="135" r="5" fill="#087CFF"/>
+    <circle cx="980" cy="40" r="5" fill="#8B5CF6"/>
+    <circle cx="980" cy="90" r="7" fill="#00E5FF">
+      <animate attributeName="r" values="6;9;6" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="140" r="5" fill="#8B5CF6"/>
+    <circle cx="1080" cy="90" r="6" fill="#087CFF"/>
+    <circle cx="1150" cy="60" r="4" fill="#FFFFFF"/>
+    <circle cx="1150" cy="120" r="4" fill="#00E5FF"/>
+  </g>
+  <text x="56" y="64" fill="#8B5CF6" font-family="'Courier New', monospace" font-size="13" letter-spacing="3.5">03 // NEURAL NETWORK FUTURISM</text>
+  <text x="56" y="112" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="2.5">AI &amp; RESEARCH LAB</text>
+  <text x="56" y="144" fill="#B8C4D6" font-family="'Segoe UI', Arial, sans-serif" font-size="15">Transformers • Bangla-English NLP • Local AI • Knowledge Retrieval</text>
+</svg>
